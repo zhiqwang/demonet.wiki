@@ -1,2 +1,2 @@
-Demonet 2020
-[Zhiqiang Wang](https://zhiqwang.com)
+Demonet 2020  
+https://zhiqwang.com
